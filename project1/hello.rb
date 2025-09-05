@@ -1,1 +1,1 @@
-puts 'Hello Beautiful World'
+puts 'Hello Beautiful Amazing World'
